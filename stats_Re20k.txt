@@ -1,0 +1,69 @@
+% Fully-resolved zero-pressure-gradient boundary layer profile measurements 
+% acquired in the High Reynolds Number Boundary Layer Wind Tunnel 
+% at the University of Melbourne using the Princeton Nano-Scale Thermal Anemometry Probe (NSTAP). 
+% ---------------------------------------- 
+% Date File Created:  October 03, 2019 
+% ---------------------------------------- 
+% Reference : Samie, M., Marusic, I., Hutchins, N., Fu, M. K., Fan, Y., Hultmark, M. and Smits, A. J.
+%             (2018) Fully-resolved measurements of turbulent boundary layer flows up to
+%             Re_\tau = 20000. J. Fluid Mech. volume 851, pp 391-415.
+%-----------------------------------------
+% Multiple measurement repeats were carried
+% out with different NSTAP probes (number of these repeats is
+% given by N). Results of these measurement repeats have been averaged to obtain the
+% averaged NSTAP statistics and spectra given here.
+% ----------------------------------------
+% Uinf   = 30.06;		 % [m/s] 
+% x      = 21;		         % [m] 
+% utau   = 0.93;		 % [m/s] 
+% delta  = 0.345;		 % [m] 
+% nu     = 1.63e-05;		 % [m^2/s] 
+% Retau  = 19680; 
+% Fs     = 80000;		 % [Acquisition frequency, Hz] 
+% Ts     = 130;			 % [Acquisition time, s] 
+% Wire_L = 6.0e-05;		 % [wire length, m] 
+% N      = 5                     % [Number if measurement repeats]
+% ------------------------------------------
+% z : 			wall-normal direction 
+% ------------------------------------------
+%  z^+             U^+
+   1.0274855e+01   8.6491849e+00
+   1.2843569e+01   9.5584819e+00
+   1.5868943e+01   1.0469714e+01
+   1.9807638e+01   1.1422369e+01
+   2.4488405e+01   1.2273220e+01
+   3.0196658e+01   1.3046458e+01
+   3.7217809e+01   1.3692858e+01
+   4.5723106e+01   1.4272487e+01
+   5.6283374e+01   1.4824154e+01
+   6.9012778e+01   1.5311034e+01
+   8.4824639e+01   1.5844111e+01
+   1.0400437e+02   1.6320805e+01
+   1.2763654e+02   1.6867932e+01
+   1.5634905e+02   1.7365670e+01
+   1.9156897e+02   1.7919080e+01
+   2.3466628e+02   1.8418042e+01
+   2.8735345e+02   1.8958589e+01
+   3.5202796e+02   1.9483462e+01
+   4.3097310e+02   2.0035579e+01
+   5.2767090e+02   2.0532290e+01
+   6.4588882e+02   2.1108111e+01
+   7.9059303e+02   2.1555866e+01
+   9.6772012e+02   2.2107845e+01
+   1.1844625e+03   2.2584349e+01
+   1.4496679e+03   2.3188949e+01
+   1.7741821e+03   2.3664190e+01
+   2.1713053e+03   2.4180966e+01
+   2.6572488e+03   2.4712865e+01
+   3.2519346e+03   2.5269194e+01
+   3.9795656e+03   2.5918880e+01
+   4.8699960e+03   2.6587526e+01
+   5.9596444e+03   2.7371097e+01
+   7.2929210e+03   2.8236522e+01
+   8.9246251e+03   2.9237746e+01
+   1.0921087e+04   3.0291243e+01
+   1.3364276e+04   3.1349673e+01
+   1.6353916e+04   3.2149779e+01
+   2.0012336e+04   3.2406530e+01
+   2.4489090e+04   3.2402038e+01
+   2.9967129e+04   3.2201355e+01
